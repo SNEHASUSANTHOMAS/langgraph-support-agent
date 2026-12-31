@@ -44,7 +44,11 @@ def main() -> None:
         if expect == "answer" and source:
             retrieval_total += 1
             vec = embed_text(q)
-            docs = hybrid_search(q, vec, top_k=5) if args.mode == "hybrid" else vector_search(vec, 5)
+            docs = (
+                hybrid_search(q, vec, top_k=5)
+                if args.mode == "hybrid"
+                else vector_search(vec, 5)
+            )
             if any(source in d["url"] for d in docs):
                 retrieval_hits += 1
 

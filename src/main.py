@@ -44,14 +44,39 @@ def index() -> str:
   <meta charset="utf-8" />
   <title>Support Agent</title>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
-    #chat { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; min-height: 320px; margin-bottom: 1rem; }
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 720px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    #chat {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 1rem;
+      min-height: 320px;
+      margin-bottom: 1rem;
+    }
     .msg { margin: 0.75rem 0; }
     .user { font-weight: 600; }
-    .badge { display: inline-block; background: #fef3c7; color: #92400e; padding: 2px 8px; border-radius: 4px; font-size: 0.8rem; }
+    .badge {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+    }
     form { display: flex; gap: 0.5rem; }
     input { flex: 1; padding: 0.6rem; border: 1px solid #ccc; border-radius: 6px; }
-    button { padding: 0.6rem 1.2rem; border: none; background: #111827; color: #fff; border-radius: 6px; cursor: pointer; }
+    button {
+      padding: 0.6rem 1.2rem;
+      border: none;
+      background: #111827;
+      color: #fff;
+      border-radius: 6px;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
@@ -78,8 +103,11 @@ def index() -> str:
       });
       const data = await res.json();
       const badge = data.handed_off ? '<span class="badge">Handed off to human</span> ' : '';
-      const links = (data.citations || []).map(c => `<a href="${c.url}" target="_blank">[${c.id}] ${c.section}</a>`).join(' ');
-      chat.innerHTML += `<div class="msg">${badge}Agent: ${data.answer}<br/><small>${links} (${data.latency_ms} ms)</small></div>`;
+      const links = (data.citations || [])
+        .map(c => `<a href="${c.url}" target="_blank">[${c.id}] ${c.section}</a>`)
+        .join(' ');
+      chat.innerHTML += `<div class="msg">${badge}Agent: ${data.answer}`
+        + `<br/><small>${links} (${data.latency_ms} ms)</small></div>`;
     };
   </script>
 </body>
