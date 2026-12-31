@@ -112,7 +112,7 @@ def crawl_and_ingest(base_url: str | None = None, max_pages: int | None = None) 
 
     embedder = get_embedder()
     texts = [f"{c['section']}\n{c['content']}" for c in all_chunks]
-    vectors = embedder.encode(texts, normalize_embeddings=True, batch_size=32).tolist()
+    vectors = [v.tolist() for v in embedder.embed(texts, batch_size=32)]
 
     with get_conn() as conn:
         with conn.cursor() as cur:
