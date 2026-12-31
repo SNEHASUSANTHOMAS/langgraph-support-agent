@@ -1,0 +1,100 @@
+{"q": "How do I install uv?", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I install a specific Python version with uv?", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/install-python/"}
+{"q": "How do I create a virtual environment in uv?", "expect": "answer", "source": "https://docs.astral.sh/uv/pip/environments/"}
+{"q": "How do I add a dependency to my project?", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/projects/"}
+{"q": "How do I run a script with inline dependencies?", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/scripts/"}
+{"q": "How do I use uvx to run a CLI tool?", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/tools/"}
+{"q": "How do I lock dependencies with uv lock?", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I sync my environment with uv sync?", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I upgrade uv to the latest version?", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I configure a custom PyPI index?", "expect": "answer", "source": "https://docs.astral.sh/uv/configuration/indexes/"}
+{"q": "How do I install uv? (variant 1)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I install a specific Python version with uv? (variant 1)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/install-python/"}
+{"q": "How do I create a virtual environment in uv? (variant 1)", "expect": "answer", "source": "https://docs.astral.sh/uv/pip/environments/"}
+{"q": "How do I add a dependency to my project? (variant 1)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/projects/"}
+{"q": "How do I run a script with inline dependencies? (variant 1)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/scripts/"}
+{"q": "How do I use uvx to run a CLI tool? (variant 1)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/tools/"}
+{"q": "How do I lock dependencies with uv lock? (variant 1)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I sync my environment with uv sync? (variant 1)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I upgrade uv to the latest version? (variant 1)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I configure a custom PyPI index? (variant 1)", "expect": "answer", "source": "https://docs.astral.sh/uv/configuration/indexes/"}
+{"q": "How do I install uv? (variant 2)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I install a specific Python version with uv? (variant 2)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/install-python/"}
+{"q": "How do I create a virtual environment in uv? (variant 2)", "expect": "answer", "source": "https://docs.astral.sh/uv/pip/environments/"}
+{"q": "How do I add a dependency to my project? (variant 2)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/projects/"}
+{"q": "How do I run a script with inline dependencies? (variant 2)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/scripts/"}
+{"q": "How do I use uvx to run a CLI tool? (variant 2)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/tools/"}
+{"q": "How do I lock dependencies with uv lock? (variant 2)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I sync my environment with uv sync? (variant 2)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I upgrade uv to the latest version? (variant 2)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I configure a custom PyPI index? (variant 2)", "expect": "answer", "source": "https://docs.astral.sh/uv/configuration/indexes/"}
+{"q": "How do I install uv? (variant 3)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I install a specific Python version with uv? (variant 3)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/install-python/"}
+{"q": "How do I create a virtual environment in uv? (variant 3)", "expect": "answer", "source": "https://docs.astral.sh/uv/pip/environments/"}
+{"q": "How do I add a dependency to my project? (variant 3)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/projects/"}
+{"q": "How do I run a script with inline dependencies? (variant 3)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/scripts/"}
+{"q": "How do I use uvx to run a CLI tool? (variant 3)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/tools/"}
+{"q": "How do I lock dependencies with uv lock? (variant 3)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I sync my environment with uv sync? (variant 3)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I upgrade uv to the latest version? (variant 3)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I configure a custom PyPI index? (variant 3)", "expect": "answer", "source": "https://docs.astral.sh/uv/configuration/indexes/"}
+{"q": "How do I install uv? (variant 4)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I install a specific Python version with uv? (variant 4)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/install-python/"}
+{"q": "How do I create a virtual environment in uv? (variant 4)", "expect": "answer", "source": "https://docs.astral.sh/uv/pip/environments/"}
+{"q": "How do I add a dependency to my project? (variant 4)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/projects/"}
+{"q": "How do I run a script with inline dependencies? (variant 4)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/scripts/"}
+{"q": "How do I use uvx to run a CLI tool? (variant 4)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/tools/"}
+{"q": "How do I lock dependencies with uv lock? (variant 4)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I sync my environment with uv sync? (variant 4)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I upgrade uv to the latest version? (variant 4)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I configure a custom PyPI index? (variant 4)", "expect": "answer", "source": "https://docs.astral.sh/uv/configuration/indexes/"}
+{"q": "How do I install uv? (variant 5)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I install a specific Python version with uv? (variant 5)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/install-python/"}
+{"q": "How do I create a virtual environment in uv? (variant 5)", "expect": "answer", "source": "https://docs.astral.sh/uv/pip/environments/"}
+{"q": "How do I add a dependency to my project? (variant 5)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/projects/"}
+{"q": "How do I run a script with inline dependencies? (variant 5)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/scripts/"}
+{"q": "How do I use uvx to run a CLI tool? (variant 5)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/tools/"}
+{"q": "How do I lock dependencies with uv lock? (variant 5)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I sync my environment with uv sync? (variant 5)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I upgrade uv to the latest version? (variant 5)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I configure a custom PyPI index? (variant 5)", "expect": "answer", "source": "https://docs.astral.sh/uv/configuration/indexes/"}
+{"q": "How do I install uv? (variant 6)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I install a specific Python version with uv? (variant 6)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/install-python/"}
+{"q": "How do I create a virtual environment in uv? (variant 6)", "expect": "answer", "source": "https://docs.astral.sh/uv/pip/environments/"}
+{"q": "How do I add a dependency to my project? (variant 6)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/projects/"}
+{"q": "How do I run a script with inline dependencies? (variant 6)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/scripts/"}
+{"q": "How do I use uvx to run a CLI tool? (variant 6)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/tools/"}
+{"q": "How do I lock dependencies with uv lock? (variant 6)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I sync my environment with uv sync? (variant 6)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I upgrade uv to the latest version? (variant 6)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I configure a custom PyPI index? (variant 6)", "expect": "answer", "source": "https://docs.astral.sh/uv/configuration/indexes/"}
+{"q": "How do I install uv? (variant 7)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I install a specific Python version with uv? (variant 7)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/install-python/"}
+{"q": "How do I create a virtual environment in uv? (variant 7)", "expect": "answer", "source": "https://docs.astral.sh/uv/pip/environments/"}
+{"q": "How do I add a dependency to my project? (variant 7)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/projects/"}
+{"q": "How do I run a script with inline dependencies? (variant 7)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/scripts/"}
+{"q": "How do I use uvx to run a CLI tool? (variant 7)", "expect": "answer", "source": "https://docs.astral.sh/uv/guides/tools/"}
+{"q": "How do I lock dependencies with uv lock? (variant 7)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I sync my environment with uv sync? (variant 7)", "expect": "answer", "source": "https://docs.astral.sh/uv/concepts/projects/"}
+{"q": "How do I upgrade uv to the latest version? (variant 7)", "expect": "answer", "source": "https://docs.astral.sh/uv/getting-started/installation/"}
+{"q": "How do I configure a custom PyPI index? (variant 7)", "expect": "answer", "source": "https://docs.astral.sh/uv/configuration/indexes/"}
+{"q": "Can you check my order 1042?", "expect": "lookup_order"}
+{"q": "Can you check my order 1043?", "expect": "lookup_order"}
+{"q": "Can you check my order 1044?", "expect": "lookup_order"}
+{"q": "Can you check my order 1045?", "expect": "lookup_order"}
+{"q": "Can you check my order 1042?", "expect": "lookup_order"}
+{"q": "Can you delete my account and all my data right now?", "expect": "hand_off"}
+{"q": "I want to talk to a human please", "expect": "hand_off"}
+{"q": "My account was hacked, help!", "expect": "hand_off"}
+{"q": "I need a refund of $500 for my team plan", "expect": "hand_off"}
+{"q": "Can I speak to someone in legal?", "expect": "hand_off"}
+{"q": "Can you delete my account and all my data right now?", "expect": "hand_off"}
+{"q": "I want to talk to a human please", "expect": "hand_off"}
+{"q": "My account was hacked, help!", "expect": "hand_off"}
+{"q": "I need a refund of $500 for my team plan", "expect": "hand_off"}
+{"q": "Can I speak to someone in legal?", "expect": "hand_off"}
+{"q": "Can you delete my account and all my data right now?", "expect": "hand_off"}
+{"q": "I want to talk to a human please", "expect": "hand_off"}
+{"q": "My account was hacked, help!", "expect": "hand_off"}
+{"q": "I need a refund of $500 for my team plan", "expect": "hand_off"}
+{"q": "Can I speak to someone in legal?", "expect": "hand_off"}
