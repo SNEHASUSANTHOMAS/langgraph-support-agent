@@ -5,24 +5,24 @@ from urllib.robotparser import RobotFileParser
 
 import httpx
 from bs4 import BeautifulSoup
+from fastembed import TextEmbedding
 from markdownify import markdownify as md
-from sentence_transformers import SentenceTransformer
 
 from src.config import settings
 from src.db import get_conn, init_db, seed_orders
 
-_embedder: SentenceTransformer | None = None
+_embedder: TextEmbedding | None = None
 
 
-def get_embedder() -> SentenceTransformer:
+def get_embedder() -> TextEmbedding:
     global _embedder
     if _embedder is None:
-        _embedder = SentenceTransformer(settings.embedding_model)
+        _embedder = TextEmbedding(model_name=settings.embedding_model)
     return _embedder
 
 
 def embed_text(text: str) -> list[float]:
-    return get_embedder().encode(text, normalize_embeddings=True).tolist()
+    return list(get_embedder().embed([text]))[0].tolist()
 
 
 def chunk_markdown_by_heading(url: str, title: str, markdown: str) -> list[dict[str, str]]:
