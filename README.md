@@ -2,6 +2,8 @@
 
 A 100% free, cited customer support agent built with **LangGraph**, **pgvector**, **FastAPI**, **Groq / Ollama**, and **Langfuse**.
 
+**Live Demo:** https://langgraph-support-agent-a3pk.onrender.com/
+
 ## The problem
 Support teams answer the same product and billing questions every week even though the answers live in public help docs. A wrong answer about billing or account security costs more than a slow one, so an agent must cite real sources, look up orders when needed, and hand off to a human whenever it isn't confident.
 
@@ -29,9 +31,9 @@ User -> FastAPI (/chat) -> LangGraph Agent
 - **Hand off over guessing:** Any doc answer without a valid `[chunk_id]` citation or matching sensitive topics automatically creates a human hand-off ticket.
 - **Hybrid RRF search:** Combines `pgvector` cosine similarity with Postgres `tsvector` full-text search for exact CLI flag and keyword matching.
 
-## Run it
+## Run it (Local)
 ```bash
-git clone <your-repo-url> && cd <your-repo>
+git clone <your-repo-url> && cd langgraph-support-agent
 cp .env.example .env   # set LLM_PROVIDER=groq (+ GROQ_API_KEY) or use local Ollama
 python3 -m venv .venv && source .venv/bin/activate
 pip install torch --index-url https://download.pytorch.org/whl/cpu
@@ -40,6 +42,17 @@ docker compose up -d db
 python -m src.ingest
 uvicorn src.main:app --reload
 ```
+
+### Test & Eval
+```bash
+ruff check src tests evals
+pytest tests/
+python -m evals.run_eval --mode hybrid --limit 20
+```
+
+## Deploy to Production ($0)
+- **Database:** Create a free PostgreSQL database on [Render](https://render.com) (with `pgvector` enabled) and run `DATABASE_URL="<render-external-db-url>" python -m src.ingest` once.
+- **App:** Deploy on [Render](https://render.com) (Free Web Service) with start command `uvicorn src.main:app --host 0.0.0.0 --port $PORT` and env vars `DATABASE_URL`, `LLM_PROVIDER=groq`, `GROQ_API_KEY`, `GROQ_MODEL=openai/gpt-oss-20b`.
 
 ## What's next
 - Nightly incremental re-crawling that only re-embeds changed pages.
